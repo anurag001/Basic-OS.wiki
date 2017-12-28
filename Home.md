@@ -1,6 +1,6 @@
 Welcome to the Basic-OS wiki!
 
-# # How does an OS work?
+# How does an OS work?
 
 1.	When you ‘turn ON’ PC, microprocessor passes control to BIOS program which is always located at the same place on EPROM.
 BIOS – BIOS is an integral part of your computer. It stands for Basic Input Output System. It is a program accessible to the microprocessor on an EPROM chip.
